@@ -1,6 +1,6 @@
 # Writing Methods
 
-Proven techniques, structures and strategies for writing, collected, ordered and condensed into one applicable standard of my own. This directory is the central standard for writing style and phrasing quality across the entire `Schreiben` repository and applies to every text (NRPG stories, lore entries, prose), whatever the world or system.
+Proven techniques, structures and strategies for writing, collected, ordered and condensed into one applicable standard of my own. This directory is the central standard for writing style and phrasing quality across the entire `Scriptorium` repository and applies to every text (NRPG stories, lore entries, prose), whatever the world or system.
 
 The repository is set up as an Obsidian vault; internal references use wikilinks (`[[…]]`).
 
