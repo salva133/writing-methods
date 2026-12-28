@@ -169,7 +169,7 @@ The requirement "Names and numbers instead of hints" stands. This section says w
 
 **Orders of magnitude by comparison with a thing, not with a base year.** "More than double the year 2048" is bookkeeping. Whatever grew, grew against something you can look at: the yard that used to lay one keel a year and now lays four.
 
-**Test.** Underline every figure in the passage and name, for each one, the person who counted it and the moment he did it. Where no such person can be found, the figure comes out and the thing it measured goes in.
+**Test.** Underline every figure in the passage and name, for each one, the person who counted it and the moment he did it. Where no such person can be found, the figure comes out and the thing it measured goes in. The person and the moment are a check for the author and never go into the text: a figure stands there as a plain fact, and nobody is shown arriving at it (see "No counting as a gesture").
 
 ---
 
@@ -333,6 +333,10 @@ The patterns in this section have one thing in common: they deliver a verdict or
 **No load-bearing verdict.** "The model holds." "The draft carries." A dam holds, a rope holds, a beam carries a roof: those are things that take a load, and with them the sentence is complete. A model, a draft, an argument or a story takes no load, the image is borrowed there and hits nothing. (In German the sentence is English *it holds*, *it carries* in German words.) Say the verdict instead. The model proves itself. The draft is right. The numbers add up.
 
 **No concessive echo.** "It was a thread that held. It was thinner, but it held." Claim, qualification, the same claim again. That sounds like a hard-won result and is a second round of the same statement. Once is enough: "The thread held." If the thinning matters, then it is an event of its own and belongs shown, with whoever pulled at it and whatever made it visible.
+
+**No counting as a gesture.** Nobody in the text counts, recounts or tallies to make a moment heavy. "He counted the strokes until there were thirteen." "The foreman counts them out in the morning and back in at night." "She counted them again. One was missing." "Let us count the cities that still answer." People do not talk like that and hardly ever do it, and the reader takes it for the machine at once. The ban covers the narrator and the characters, every language, and every costume of the same act: tally marks, notches, a finger moving down a row, a list read off number by number, two totals that have to agree, "I have lost count". Say what happened: "The bells struck thirteen." "One man was missing that evening." A substitute gesture in the place of the counting is the same line again (see "Cut Without Replacement").
+
+Counting stays where it is somebody's business and the text is about that business, such as a census, a vote or a till being cashed up, and it stays in rules text that states an amount. Even there it is said once and in passing.
 
 **No ominous afterthought.** "Yet." "For now." "Until then." A word tacked on that hints at a future misfortune without naming one. The same empty grab in the other temporal direction, and a worn-out one-word sentence on top of it (see "One-word sentences are punchlines, not building blocks" above).
 
